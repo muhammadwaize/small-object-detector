@@ -5,6 +5,11 @@
 ### 1. Project Overview
 This project evaluates pretrained YOLOv8n and compares it with a fine-tuned
 YOLOv8n model for small-object detection using the VisDrone2019 dataset.
+## Kaggle Notebook
+
+The complete implementation, dataset preparation, model training, evaluation, and visualization are available in the Kaggle notebook.
+
+[Open YOLOv8 VisDrone Kaggle Notebook](https://www.kaggle.com/code/muhammedwaize/small-object-detection-ipynb)
 
 The objective is to investigate whether fine-tuning improves object detection
 in crowded aerial and traffic scenes.
